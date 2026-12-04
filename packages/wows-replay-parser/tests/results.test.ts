@@ -100,9 +100,9 @@ describe('battle results', () => {
     expect(getSelfPlayer(createMeta({ playerID: 0, playerName: 'Bob' }), results)?.name).toBe('Bob')
   })
 
-  test('ships the 15.10 mapping snapshot', () => {
-    expect(getLatestMappingVersion()).toBe('15.10')
-    expect(LATEST_MAPPING.version).toBe('15.10')
+  test('ships the 15.11 mapping snapshot', () => {
+    expect(getLatestMappingVersion()).toBe('15.11')
+    expect(LATEST_MAPPING.version).toBe('15.11')
     expect(LATEST_MAPPING.publicResultIndices.account_db_id).toBe(0)
     expect(LATEST_MAPPING.publicResultIndices.damage).toBe(438)
     expect(LATEST_MAPPING.publicResultIndices.RIBBON_MAIN_CALIBER).toBe(493)
