@@ -1,5 +1,11 @@
 # wows-replay-parser
 
+## 1.1.1
+
+### Patch Changes
+
+- 51ea7da: 更新 15.11 对局结果字段映射。
+
 ## 1.1.0
 
 ### Minor Changes
